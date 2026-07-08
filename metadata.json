@@ -1,0 +1,6 @@
+{
+  "name": "BLVCK DOC",
+  "description": "A comprehensive, premium Document Management & PDF Toolkit with advanced camera scanning, local file tools, OCR, and Gemini AI-driven insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
